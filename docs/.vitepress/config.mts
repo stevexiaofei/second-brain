@@ -150,6 +150,7 @@ export default withMermaid(
         { text: 'Autonomous Driving', items: [
           { text: 'Overview', link: '/knowledge/autonomous-driving/' },
           { text: '训练数据管理', link: '/knowledge/autonomous-driving/data-management' },
+          { text: 'Meta DB V2 设计解析', link: '/knowledge/autonomous-driving/meta-db-v2-design' },
           { text: 'BEV Data Manager 列式存储', link: '/knowledge/autonomous-driving/bev-data-manager' },
           { text: '端到端轨迹预测总览', link: '/knowledge/autonomous-driving/e2e-trajectory-diffusion-model' },
           { text: '六路 token 注意力编码', link: '/knowledge/autonomous-driving/six-modality-attention-encoder' },
@@ -191,7 +192,6 @@ export default withMermaid(
           { text: 'DFD 数据流图', link: '/knowledge/engineering/dfd' },
           { text: 'Git on NFS', link: '/knowledge/engineering/git-on-nfs' },
           { text: 'Linux 挂载与磁盘查看', link: '/knowledge/engineering/linux-mount-and-disk-inspection' },
-          { text: 'Meta DB V2 设计解析', link: '/knowledge/engineering/meta-db-v2-design' },
           { text: 'System Design 学习路线图', link: '/knowledge/engineering/system-design-learning-roadmap' },
           { text: '黑芝麻模型训练平台架构', link: '/knowledge/engineering/mlops-platform/black-sesame-training-platform' },
           { text: '局域网 Volcano 集群', link: '/knowledge/engineering/mlops-platform/lan-volcano-cluster' },

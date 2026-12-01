@@ -860,7 +860,7 @@ System Design 的终点不是记住某个公司使用了什么组件，而是形
 - [分布式存储基础总览](../distributed-systems/distributed-storage/)
 - [Kubernetes 入门 Wiki](./kubernetes/)
 - [MLOps 平台专题](./mlops-platform/)
-- [自动驾驶数据集 Meta DB V2 设计解析](./meta-db-v2-design.md)
+- [自动驾驶数据集 Meta DB V2 设计解析](../autonomous-driving/meta-db-v2-design.md)
 - [ER 图](./er-diagram.md)
 - [DFD（数据流图）](./dfd.md)
 - [UML 类图](./uml-class-diagram.md)
