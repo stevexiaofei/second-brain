@@ -155,7 +155,7 @@ model output → 推理主线程显式 detach().cpu() → 有界 queue(2)
 ## Related Knowledge
 
 - [自动驾驶训练数据管理最佳实践](./data-management.md) — 本组件遵循的通用原则版（版本化、清单驱动、分层存储）
-- [自动驾驶数据集 Meta DB V2 设计解析](../engineering/meta-db-v2-design.md) — 同一数据体系的元数据索引层；本组件管"数据本体字节"，Meta DB 管"哪些 session/frame/label 可用"
+- [自动驾驶数据集 Meta DB V2 设计解析](./meta-db-v2-design.md) — 同一数据体系的元数据索引层；本组件管"数据本体字节"，Meta DB 管"哪些 session/frame/label 可用"
 - [端到端轨迹预测的训练闭环与数据管线](./e2e-training-pipeline.md) — 消费侧：训练循环如何按 rank 预分片读列存
 - [面向 AI 训练与多云场景的存储工程地图](../distributed-systems/distributed-storage/ai-training-and-multicloud-storage-map.md) — 对象存储/并行文件系统/缓存的底层原理
 - [对象存储](../distributed-systems/distributed-storage/object-storage.md) — S3 backend 语义差异（head-then-put、TOCTOU）的通用背景
