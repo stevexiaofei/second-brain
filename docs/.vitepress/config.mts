@@ -175,6 +175,10 @@ export default withMermaid(
             { text: 'inode：文件身份与元数据', link: '/knowledge/distributed-systems/distributed-storage/inode-file-metadata' },
             { text: '元数据与性能瓶颈', link: '/knowledge/distributed-systems/distributed-storage/metadata-and-performance' },
             { text: 'Ceph、Lustre、MinIO 入门概览', link: '/knowledge/distributed-systems/distributed-storage/ceph-lustre-minio-overview' }
+          ]},
+          { text: '分布式网络', collapsed: true, items: [
+            { text: '网络知识地图', link: '/knowledge/distributed-systems/networking/' },
+            { text: '网卡与交换机', link: '/knowledge/distributed-systems/networking/nic-and-switch' }
           ]}
         ]},
         { text: 'Engineering', items: [

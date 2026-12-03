@@ -19,6 +19,11 @@
 - [Ceph、Lustre、MinIO 入门概览](./distributed-storage/ceph-lustre-minio-overview.md) — 常见系统定位、结构和学习入口
 - [目录总览](./distributed-storage/) — 这一组笔记的入口目录
 
+## Networking
+
+- [分布式网络知识地图](./networking/index.md) — 本专题总入口：分层地图、12 个主题清单、三条学习路径（存储向 / 训练向 / 快速排障向）
+- [网卡与交换机](./networking/nic-and-switch.md) — 数据从一台机器到另一台：DMA 与多队列、协议栈的两次拷贝、按表转发与缓冲区、PFC/ECN 无损网络、Spine-Leaf 拓扑
+
 ## Databases
 
 - LSM-Tree
