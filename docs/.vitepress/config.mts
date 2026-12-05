@@ -186,6 +186,7 @@ export default withMermaid(
           { text: 'pyproject.toml', link: '/knowledge/engineering/pyproject-toml' },
           { text: 'Profiling 专题', link: '/knowledge/engineering/profiling/' },
           { text: 'C++ 内存顺序专题', link: '/knowledge/engineering/cpp/' },
+          { text: '面试 Coding 专题', link: '/knowledge/engineering/interview-coding/' },
           { text: 'MongoDB 与 PyMongo', link: '/knowledge/engineering/mongodb-pymongo-getting-started' },
           { text: 'ER 图', link: '/knowledge/engineering/er-diagram' },
           { text: 'UML 类图', link: '/knowledge/engineering/uml-class-diagram' },
@@ -196,6 +197,19 @@ export default withMermaid(
           { text: '黑芝麻模型训练平台架构', link: '/knowledge/engineering/mlops-platform/black-sesame-training-platform' },
           { text: '局域网 Volcano 集群', link: '/knowledge/engineering/mlops-platform/lan-volcano-cluster' },
           { text: '千卡网络拓扑与 NCCL', link: '/knowledge/engineering/mlops-platform/thousand-gpu-network-topology' }
+        ]},
+        { text: '面试 Coding', collapsed: true, items: [
+          { text: '专题总览与学习路线', link: '/knowledge/engineering/interview-coding/' },
+          { text: '01 数组、哈希与前缀和', link: '/knowledge/engineering/interview-coding/01-array-hash-prefix-sum' },
+          { text: '02 双指针与滑动窗口', link: '/knowledge/engineering/interview-coding/02-two-pointers-sliding-window' },
+          { text: '03 链表、栈与队列', link: '/knowledge/engineering/interview-coding/03-linked-list-stack-queue' },
+          { text: '04 二叉树、堆与二分搜索', link: '/knowledge/engineering/interview-coding/04-tree-heap-binary-search' },
+          { text: '05 回溯、贪心与动态规划', link: '/knowledge/engineering/interview-coding/05-backtracking-greedy-dp' },
+          { text: '06 图、拓扑排序与并查集', link: '/knowledge/engineering/interview-coding/06-graph-union-find' },
+          { text: '07 区间、位运算与数学', link: '/knowledge/engineering/interview-coding/07-interval-bit-math' },
+          { text: '08 C++ 实现与并发设计', link: '/knowledge/engineering/interview-coding/08-cpp-implementation-and-concurrency' },
+          { text: '09 解题流程与复盘', link: '/knowledge/engineering/interview-coding/09-interview-method-and-checklist' },
+          { text: '10 分主题练习清单', link: '/knowledge/engineering/interview-coding/10-practice-list' }
         ]},
         { text: 'Kubernetes', collapsed: true, items: [
           { text: '专题总览', link: '/knowledge/engineering/kubernetes/' },
