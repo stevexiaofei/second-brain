@@ -19,6 +19,8 @@
 - [DFD（数据流图）](./dfd.md) — 描述数据流动与加工的结构化分析工具
 - [Git on NFS](./git-on-nfs.md) — 工程踩坑经验
 - [Linux 挂载与磁盘查看指南](./linux-mount-and-disk-inspection.md) — mount/findmnt/mountpoint/df/lsblk 的分工，NFS 挂载与 /etc/fstab 排查
+- [mmap：把文件当内存访问的优化与代价](./mmap-file-io.md) — 虚拟地址映射文件、缺页路径、零拷贝边界与 msync 持久化
+- [训练数据缓存演示工程](./training-cache-demo.md) — 可运行的 C++ shard 缓存：LRU、预取、checksum 与 buffered/mmap/O_DIRECT 后端
 - [System Design 学习路线图](./system-design-learning-roadmap.md) — 从需求建模、容量估算、存储与分布式系统，到可靠性、平台工程和 AI 基础设施的系统设计路线
 - [MLOps 平台专题](./mlops-platform/) — 混合云训练平台架构：双入口管理、ACK 统一调度、开发与训练分离、存储分层
 - [MLOps 平台专题](./mlops-platform/) — 混合云模型训练平台架构：ACK 统一调度、双入口管理、存储分层与可观测性

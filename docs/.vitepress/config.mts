@@ -193,6 +193,8 @@ export default withMermaid(
           { text: 'DFD 数据流图', link: '/knowledge/engineering/dfd' },
           { text: 'Git on NFS', link: '/knowledge/engineering/git-on-nfs' },
           { text: 'Linux 挂载与磁盘查看', link: '/knowledge/engineering/linux-mount-and-disk-inspection' },
+          { text: 'mmap 文件映射', link: '/knowledge/engineering/mmap-file-io' },
+          { text: '训练数据缓存演示工程', link: '/knowledge/engineering/training-cache-demo' },
           { text: 'System Design 学习路线图', link: '/knowledge/engineering/system-design-learning-roadmap' },
           { text: '黑芝麻模型训练平台架构', link: '/knowledge/engineering/mlops-platform/black-sesame-training-platform' },
           { text: '局域网 Volcano 集群', link: '/knowledge/engineering/mlops-platform/lan-volcano-cluster' },
