@@ -379,6 +379,7 @@ payload 和读缓冲也使用 `RAND_BLOCK`。因此每次起始位置按 4KiB �
 ## Related
 
 - [系统层观测：htop、nvidia-smi 与 IO / 网络](01-system-level-observability.md) — 测试前确认负载
+- [mmap：把文件当内存访问的优化与代价](../mmap-file-io.md) — 本文 read/write 路径之外的第三种文件访问接口
 - [并行文件系统](../../distributed-systems/distributed-storage/parallel-file-systems.md) — 条带化与 metadata 瓶颈
 - [元数据与性能瓶颈](../../distributed-systems/distributed-storage/metadata-and-performance.md) — 小文件场景
 - [面向 AI 训练与多云场景的存储工程地图](../../distributed-systems/distributed-storage/ai-training-and-multicloud-storage-map.md) — 数据管线选型

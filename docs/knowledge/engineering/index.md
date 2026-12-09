@@ -11,6 +11,7 @@
 - [pyproject.toml — Python 项目的声明式控制面](./pyproject-toml.md) — 项目元数据、构建后端与开发工具配置的标准入口
 - [Profiling 专题](./profiling/) — 性能问题的分层排查工具箱：htop → py-spy → torch.profiler → nsys → ncu
 - [C++ 内存顺序专题](./cpp/) — 从编译器重排/CPU 乱序/缓存一致性，到六种内存顺序、各架构屏障与无锁实战
+- [面试 Coding 专题](./interview-coding/) — 按数组、双指针、树、图、DP、C++ 实现和面试流程组织的高频解题模式
 - [Kubernetes 入门 Wiki](./kubernetes/) — 按 roadmap.sh 路径学习容器编排、工作负载、网络、存储、安全与运维
 - [MongoDB 与 PyMongo 入门指南](./mongodb-pymongo-getting-started.md) — Python 文档数据库入门：CRUD、索引、聚合与建模
 - [ER 图（实体-关系图）](./er-diagram.md) — 数据库概念设计的图形化工具
@@ -18,6 +19,8 @@
 - [DFD（数据流图）](./dfd.md) — 描述数据流动与加工的结构化分析工具
 - [Git on NFS](./git-on-nfs.md) — 工程踩坑经验
 - [Linux 挂载与磁盘查看指南](./linux-mount-and-disk-inspection.md) — mount/findmnt/mountpoint/df/lsblk 的分工，NFS 挂载与 /etc/fstab 排查
+- [mmap：把文件当内存访问的优化与代价](./mmap-file-io.md) — 虚拟地址映射文件、缺页路径、零拷贝边界与 msync 持久化
+- [训练数据缓存演示工程](./training-cache-demo.md) — 可运行的 C++ shard 缓存：LRU、预取、checksum 与 buffered/mmap/O_DIRECT 后端
 - [System Design 学习路线图](./system-design-learning-roadmap.md) — 从需求建模、容量估算、存储与分布式系统，到可靠性、平台工程和 AI 基础设施的系统设计路线
 - [MLOps 平台专题](./mlops-platform/) — 混合云训练平台架构：双入口管理、ACK 统一调度、开发与训练分离、存储分层
 - [MLOps 平台专题](./mlops-platform/) — 混合云模型训练平台架构：ACK 统一调度、双入口管理、存储分层与可观测性
