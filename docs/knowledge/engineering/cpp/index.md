@@ -108,6 +108,10 @@ flowchart LR
 | 04 | [无锁实战：自旋锁、SPSC 环形队列与 RCU](./04-lock-free-patterns.md) | 三套原语的内存顺序逐行推理、伪共享、RCU 简化版的两处不安全点 |
 | 05 | [检测、验证与查看真实指令](./05-detection-and-tools.md) | TSan / Relacy / CDSChecker / Compiler Explorer 的能力边界与组合流程 |
 
+## 面试速查
+
+- [C++ 面试高频问题 Q&A](./interview-qa.md) — 43 道高频题（对象模型 / RAII / 智能指针 / STL / 模板 / 并发 / 编译链接）的短答案；涉及本专题的题目已标注 📘 并链到对应笔记
+
 ## 五条最该记住的结论
 
 1. **"写入的生效顺序" ≠ "代码的执行顺序"**，原因是编译器重排 + Store Buffer + Invalidate Queue 三层叠加。

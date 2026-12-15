@@ -244,8 +244,9 @@ export default withMermaid(
           { text: '07 PyTorch 分布式训练性能分析', link: '/knowledge/engineering/profiling/07-pytorch-distributed-profiling' },
           { text: '08 磁盘 IO 压测', link: '/knowledge/engineering/profiling/08-disk-io-benchmark' }
         ]},
-        { text: 'C++ 内存顺序', collapsed: true, items: [
-          { text: '专题总览', link: '/knowledge/engineering/cpp/' },
+        { text: 'C++', collapsed: true, items: [
+          { text: '内存顺序专题总览', link: '/knowledge/engineering/cpp/' },
+          { text: '面试高频问题 Q&A', link: '/knowledge/engineering/cpp/interview-qa' },
           { text: '01 顺序为什么会变', link: '/knowledge/engineering/cpp/01-reordering-and-cache-coherence' },
           { text: '02 六种内存顺序全景', link: '/knowledge/engineering/cpp/02-six-memory-orders' },
           { text: '03 各架构的内存模型与屏障指令', link: '/knowledge/engineering/cpp/03-barriers-by-architecture' },
