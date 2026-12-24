@@ -9,6 +9,7 @@
 - [Claude Compatibility Layer](../../.claude/README.md)
 - [Autonomous Driving](./autonomous-driving/)
 - [Distributed Systems](./distributed-systems/)
+- [Data Infrastructure](./data-infrastructure/)
 - [Engineering](./engineering/)
 - [Investing](./investing/)
 - [Learning](./learning/)

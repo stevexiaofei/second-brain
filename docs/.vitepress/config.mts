@@ -57,7 +57,28 @@ export default withMermaid(
           { text: 'CUTLASS / CuTe', link: '/knowledge/ai/systems/cutlass/' },
           { text: '并行策略（5D Parallelism）', link: '/knowledge/ai/systems/parallelism/' },
           { text: 'Semantica 知识图谱', link: '/knowledge/ai/systems/semantica' },
-          { text: 'Attention 头变体：MHA/MQA/GQA/MLA', link: '/knowledge/ai/attention-head-variants' }
+          { text: 'Attention 头变体：MHA/MQA/GQA/MLA', link: '/knowledge/ai/attention-head-variants' },
+          { text: '网络结构（Transformer / ViT / DiT）', link: '/knowledge/ai/architectures/' },
+          { text: 'Loss 与训练目标', link: '/knowledge/ai/losses/' }
+        ]},
+        { text: '网络结构', collapsed: true, items: [
+          { text: '专题总览', link: '/knowledge/ai/architectures/' },
+          { text: '01 Transformer 基本结构', link: '/knowledge/ai/architectures/01-transformer' },
+          { text: '02 ViT：图像切 patch 当 token', link: '/knowledge/ai/architectures/02-vit' },
+          { text: '03 DiT：扩散主干换成 Transformer', link: '/knowledge/ai/architectures/03-dit' },
+          { text: '04 CNN 与 ResNet', link: '/knowledge/ai/architectures/04-cnn-and-resnet' },
+          { text: '05 U-Net：编码-解码与跳跃连接', link: '/knowledge/ai/architectures/05-unet' },
+          { text: '06 Swin：局部窗口与层次化', link: '/knowledge/ai/architectures/06-swin' },
+          { text: '07 Mamba 与状态空间模型', link: '/knowledge/ai/architectures/07-mamba-and-ssm' },
+          { text: '08 RoPE：旋转位置编码', link: '/knowledge/ai/architectures/08-rope' }
+        ]},
+        { text: 'Loss 与训练目标', collapsed: true, items: [
+          { text: '专题总览', link: '/knowledge/ai/losses/' },
+          { text: '01 回归损失：MSE / L1 / Huber', link: '/knowledge/ai/losses/01-regression-losses' },
+          { text: '02 分类损失：CE / BCE / Focal', link: '/knowledge/ai/losses/02-classification-losses' },
+          { text: '03 检测与分割损失：IoU 族 / DFL / Dice', link: '/knowledge/ai/losses/03-detection-and-segmentation-losses' },
+          { text: '04 生成与表示学习损失', link: '/knowledge/ai/losses/04-generative-and-contrastive-losses' },
+          { text: '05 多任务加权与数值稳定性', link: '/knowledge/ai/losses/05-loss-weighting-and-numerics' }
         ]},
         { text: '并行策略', collapsed: true, items: [
           { text: '专题总览', link: '/knowledge/ai/systems/parallelism/' },
@@ -150,13 +171,23 @@ export default withMermaid(
         { text: 'Autonomous Driving', items: [
           { text: 'Overview', link: '/knowledge/autonomous-driving/' },
           { text: '训练数据管理', link: '/knowledge/autonomous-driving/data-management' },
+          { text: 'ZLake 多模态湖仓（万物皆表）', link: '/knowledge/autonomous-driving/zlake-multimodal-lakehouse' },
           { text: 'Meta DB V2 设计解析', link: '/knowledge/autonomous-driving/meta-db-v2-design' },
           { text: 'BEV Data Manager 列式存储', link: '/knowledge/autonomous-driving/bev-data-manager' },
           { text: '端到端轨迹预测总览', link: '/knowledge/autonomous-driving/e2e-trajectory-diffusion-model' },
           { text: '六路 token 注意力编码', link: '/knowledge/autonomous-driving/six-modality-attention-encoder' },
           { text: '锚点扩散解码器', link: '/knowledge/autonomous-driving/anchor-diffusion-decoder' },
           { text: '轨迹预测 Loss 与评测指标', link: '/knowledge/autonomous-driving/trajectory-loss-and-metrics' },
-          { text: '端到端训练闭环与数据管线', link: '/knowledge/autonomous-driving/e2e-training-pipeline' }
+          { text: '端到端训练闭环与数据管线', link: '/knowledge/autonomous-driving/e2e-training-pipeline' },
+          { text: 'LiDAR 3D 检测（OpenPCDet 谱系）', collapsed: true, items: [
+            { text: 'Overview', link: '/knowledge/autonomous-driving/lidar-detection/' },
+            { text: '点、体素、柱：表征选择', link: '/knowledge/autonomous-driving/lidar-detection/representation' },
+            { text: '从 anchor 到 center：检测头', link: '/knowledge/autonomous-driving/lidar-detection/detection-heads' },
+            { text: '双阶段细化：RoI 特征', link: '/knowledge/autonomous-driving/lidar-detection/two-stage-refinement' },
+            { text: '全稀疏检测：VoxelNeXt 与 DSVT', link: '/knowledge/autonomous-driving/lidar-detection/sparse-detection' },
+            { text: '时序融合：MPPNet', link: '/knowledge/autonomous-driving/lidar-detection/temporal-fusion' },
+            { text: '多模态融合：BEVFusion 与 TransFusion', link: '/knowledge/autonomous-driving/lidar-detection/multimodal-fusion' }
+          ]}
         ]},
         { text: 'Distributed Systems', items: [
           { text: 'Overview', link: '/knowledge/distributed-systems/' },
@@ -181,6 +212,12 @@ export default withMermaid(
             { text: '网卡与交换机', link: '/knowledge/distributed-systems/networking/nic-and-switch' }
           ]}
         ]},
+        { text: 'Data Infrastructure', items: [
+          { text: 'Overview', link: '/knowledge/data-infrastructure/' },
+          { text: '湖仓（Lakehouse）', link: '/knowledge/data-infrastructure/lakehouse' },
+          { text: 'Lance 列式格式', link: '/knowledge/data-infrastructure/lance' },
+          { text: 'Mini Lance 实现', link: '/knowledge/data-infrastructure/mini-lance' }
+        ]},
         { text: 'Engineering', items: [
           { text: 'Overview', link: '/knowledge/engineering/' },
           { text: 'RVV 算子开发', link: '/knowledge/engineering/rvv-operator-development' },
@@ -202,7 +239,9 @@ export default withMermaid(
           { text: 'System Design 学习路线图', link: '/knowledge/engineering/system-design-learning-roadmap' },
           { text: '黑芝麻模型训练平台架构', link: '/knowledge/engineering/mlops-platform/black-sesame-training-platform' },
           { text: '局域网 Volcano 集群', link: '/knowledge/engineering/mlops-platform/lan-volcano-cluster' },
-          { text: '千卡网络拓扑与 NCCL', link: '/knowledge/engineering/mlops-platform/thousand-gpu-network-topology' }
+          { text: '千卡网络拓扑与 NCCL', link: '/knowledge/engineering/mlops-platform/thousand-gpu-network-topology' },
+          { text: 'Serverless 专题', link: '/knowledge/engineering/serverless/' },
+          { text: '阿里云 FC 的 CLI 部署', link: '/knowledge/engineering/serverless/01-aliyun-fc-cli-deployment' }
         ]},
         { text: '面试 Coding', collapsed: true, items: [
           { text: '专题总览与学习路线', link: '/knowledge/engineering/interview-coding/' },
@@ -215,7 +254,8 @@ export default withMermaid(
           { text: '07 区间、位运算与数学', link: '/knowledge/engineering/interview-coding/07-interval-bit-math' },
           { text: '08 C++ 实现与并发设计', link: '/knowledge/engineering/interview-coding/08-cpp-implementation-and-concurrency' },
           { text: '09 解题流程与复盘', link: '/knowledge/engineering/interview-coding/09-interview-method-and-checklist' },
-          { text: '10 分主题练习清单', link: '/knowledge/engineering/interview-coding/10-practice-list' }
+          { text: '10 分主题练习清单', link: '/knowledge/engineering/interview-coding/10-practice-list' },
+          { text: '题解：接雨水', link: '/knowledge/engineering/interview-coding/problems/trapping-rain-water' }
         ]},
         { text: 'Kubernetes', collapsed: true, items: [
           { text: '专题总览', link: '/knowledge/engineering/kubernetes/' },
@@ -251,7 +291,9 @@ export default withMermaid(
           { text: '02 六种内存顺序全景', link: '/knowledge/engineering/cpp/02-six-memory-orders' },
           { text: '03 各架构的内存模型与屏障指令', link: '/knowledge/engineering/cpp/03-barriers-by-architecture' },
           { text: '04 无锁实战：自旋锁 / SPSC / RCU', link: '/knowledge/engineering/cpp/04-lock-free-patterns' },
-          { text: '05 检测、验证与查看真实指令', link: '/knowledge/engineering/cpp/05-detection-and-tools' }
+          { text: '05 检测、验证与查看真实指令', link: '/knowledge/engineering/cpp/05-detection-and-tools' },
+          { text: '06 虚函数与虚函数表', link: '/knowledge/engineering/cpp/06-virtual-functions-and-vtable' },
+          { text: '07 STL 容器常用方法速查', link: '/knowledge/engineering/cpp/07-stl-containers-api' }
         ]},
         { text: 'Learning', items: [
           { text: 'Overview', link: '/knowledge/learning/' },

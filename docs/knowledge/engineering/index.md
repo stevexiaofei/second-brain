@@ -25,6 +25,8 @@
 - [System Design 学习路线图](./system-design-learning-roadmap.md) — 从需求建模、容量估算、存储与分布式系统，到可靠性、平台工程和 AI 基础设施的系统设计路线
 - [MLOps 平台专题](./mlops-platform/) — 混合云训练平台架构：双入口管理、ACK 统一调度、开发与训练分离、存储分层
 - [MLOps 平台专题](./mlops-platform/) — 混合云模型训练平台架构：ACK 统一调度、双入口管理、存储分层与可观测性
+- [Serverless 专题](./serverless/) — 用声明式 YAML + CLI 替代控制台点选，让函数部署可复现、可 review
+- [阿里云 FC 的 CLI 部署（Serverless Devs）](./serverless/01-aliyun-fc-cli-deployment.md) — `s init` → `s.yaml` → `s deploy` 一条命令上线，附生命周期命令与 FC2/FC3 差异
 
 ## Linux
 

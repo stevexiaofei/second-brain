@@ -108,6 +108,11 @@ flowchart LR
 | 04 | [无锁实战：自旋锁、SPSC 环形队列与 RCU](./04-lock-free-patterns.md) | 三套原语的内存顺序逐行推理、伪共享、RCU 简化版的两处不安全点 |
 | 05 | [检测、验证与查看真实指令](./05-detection-and-tools.md) | TSan / Relacy / CDSChecker / Compiler Explorer 的能力边界与组合流程 |
 
+## 语言机制
+
+- [06 虚函数与虚函数表](./06-virtual-functions-and-vtable.md) — 为什么需要运行时多态、vptr/vtable 如何工作、代价与六个常见坑（本文不属于内存顺序专题）
+- [07 STL 容器常用方法速查](./07-stl-containers-api.md) — 序列/关联/无序/适配器四类容器的增删查接口、复杂度与高频陷阱
+
 ## 面试速查
 
 - [C++ 面试高频问题 Q&A](./interview-qa.md) — 43 道高频题（对象模型 / RAII / 智能指针 / STL / 模板 / 并发 / 编译链接）的短答案；涉及本专题的题目已标注 📘 并链到对应笔记
