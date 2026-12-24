@@ -9,5 +9,6 @@ docs/.vitepress/dist/
 .idea/
 _tmp_screenshot/
 print/
+scripts/mini-lance/_mini_lance/
 .claude/worktrees/
 .claude/test.txt
